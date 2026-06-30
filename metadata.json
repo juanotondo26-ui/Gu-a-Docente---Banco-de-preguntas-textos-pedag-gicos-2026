@@ -1,0 +1,6 @@
+{
+  "name": "Banco d preguntas textos pedagógicos 2026",
+  "description": "Banco de preguntas y tarjetas didácticas interactivas sobre textos pedagógicos y normativa básica para capacitación docente 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
